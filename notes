@@ -1,0 +1,8 @@
+first part of the program is one that generates data files to
+robot logic with 
+
+part one has imputs for time step and you can enter comands in at
+centain points. the program will interpolate betwen them at every timestep at a given rate, acting kind of like the timeline in blender 
+
+the next part would be to impliment somethign that can fake sensor data, ie it uses the imputs to make a movement vector which can change at a centain rate 
+posibly use imput from a gamepad if that works 
